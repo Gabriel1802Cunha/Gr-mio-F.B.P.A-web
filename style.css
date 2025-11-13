@@ -1,0 +1,146 @@
+body {
+    background-color: lightskyblue;
+}
+
+h1 {
+    color: blue;
+    font-size: 30px;
+}
+
+
+.links {
+    background: rgb(8, 72, 209);
+    padding: 20px;
+    text-align: center;
+}
+
+a {
+    color: rgb(255, 255, 255);
+}
+
+p {
+    color: rgb(0, 0, 0);
+    font-size: 25px;
+
+}
+
+.texto {
+    font-size: 25px;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    width: 90%;
+    margin: 20px auto;
+    text-align: justify;
+    line-height: 1.6;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+
+}
+
+.links a {
+    margin: 0 15px;
+    font-size: 30px;
+
+}
+
+.links a:hover {
+    color: black;
+}
+
+img {
+    border-radius: 40px;
+
+}
+
+.torcida {
+    color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.Imagem {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+#customers td,
+#customers th {
+    border: 3px solid #000000;
+    padding: 30px;
+}
+
+#customers {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+#customers thead {
+    padding-top: 11px;
+    padding-bottom: 20px;
+    text-align: left;
+    background-color: rgb(17, 0, 248);
+    color: #ffffff;
+}
+
+#customers tbody>tr:nth-child(even) {
+    background-color: #2a84fa;
+}
+
+#customers tbody>tr:hover {
+    background-color: #00fc0d;
+}
+
+
+
+* {
+    border-radius: 10px;
+    font-size: 30px;
+    box-sizing: border-box;
+}
+
+#container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0%;
+    border: 5px solid rgb(0, 0, 0);
+    background-color: rgb(49, 176, 250);
+    padding: 50px;
+}
+
+.grupo {
+    width: 60vi;
+
+}
+
+input,
+select,
+fieldset {
+    width: 90%;
+    padding: 20px;
+    border: 4px solid rgb(0, 0, 0);
+    margin-top: 20px;
+}
+
+input[type=radio] {
+    width: 20%;
+}
+
+.btn {
+    background-color: rgb(19, 0, 192);
+    color: rgb(255, 255, 255);
+    border: 0px solid rgb(19, 0, 189);
+}
+
+label {
+    display: block;
+}
+
+.gen label {
+    display: inline;
+}
